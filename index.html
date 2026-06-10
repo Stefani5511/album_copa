@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Álbum da Copa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="auth-screen" class="auth-container">
+
+        <div class="auth-box">
+
+            <h1>⚽ Álbum da Copa</h1>
+
+            <p class="subtitle">
+                Faça login para acessar sua coleção
+            </p>
+
+            <div class="form-group">
+
+                <input
+                    type="email"
+                    id="auth-email"
+                    placeholder="Digite seu e-mail"
+                >
+
+                <input
+                    type="password"
+                    id="auth-senha"
+                    placeholder="Digite sua senha"
+                >
+
+            </div>
+
+            <div class="auth-buttons">
+
+                <button
+                    id="btn-login"
+                    class="btn-primary"
+                >
+                    Entrar
+                </button>
+
+                <button
+                    id="btn-cadastro"
+                    class="btn-secondary"
+                >
+                    Criar Conta
+                </button>
+
+                <div class="divider">
+                    ou
+                </div>
+
+                <button
+                    id="btn-google"
+                    class="btn-google"
+                >
+                    Entrar com Google
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="dashboard-screen" class="dashboard hidden">
+
+        <header class="navbar">
+
+            <div class="logo">
+                ⚽ Álbum da Copa
+            </div>
+
+            <div class="user-area">
+
+                <span id="user-display-name">
+                </span>
+
+                <button
+                    id="btn-logout"
+                    class="btn-logout"
+                >
+                    Sair
+                </button>
+
+            </div>
+
+        </header>
+
+        <section class="hero">
+
+            <h1>
+                ÁLBUM DA COPA
+            </h1>
+
+            <p>Monte sua coleção aqui!</p>
+
+            <button
+                id="btn-abrir-modal"
+                class="btn-add"
+            >
+                + Adicionar Figurinha
+            </button>
+
+        </section>
+
+        <!-- ÁLBUM -->
+        <section class="album">
+
+            <div class="album-header">
+
+                <h2>
+                    Minha Coleção
+                </h2>
+
+            </div>
+
+            <div
+                id="cards-container"
+                class="cards"
+            >
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- MODAL -->
+    <div
+        id="modal"
+        class="modal hidden"
+    >
+
+        <div class="modal-content">
+
+            <h2>
+                Adicionar Figurinha
+            </h2>
+
+            <input
+                type="text"
+                id="figurinha-nome"
+                placeholder="Nome do jogador"
+            >
+
+            <input
+                type="number"
+                id="figurinha-numero"
+                placeholder="Número da camisa"
+            >
+
+            <input
+                type="text"
+                id="figurinha-posicao"
+                placeholder="Posição (Ex: Atacante)"
+            >
+
+            <select id="figurinha-selecao">
+
+                <option value="">
+                    Selecione um país
+                </option>
+
+                <option>Brasil</option>
+                <option>Argentina</option>
+                <option>França</option>
+                <option>Alemanha</option>
+                <option>Espanha</option>
+                <option>Portugal</option>
+                <option>Inglaterra</option>
+                <option>Uruguai</option>
+                <option>Holanda</option>
+                <option>Bélgica</option>
+                <option>Croácia</option>
+                <option>Japão</option>
+
+            </select>
+
+            <input
+                type="url"
+                id="figurinha-imagem"
+                placeholder="URL da imagem"
+            >
+
+            <div class="modal-buttons">
+
+                <button
+                    id="btn-salvar"
+                    class="btn-primary"
+                >
+                    Salvar Figurinha
+                </button>
+
+                <button
+                    id="btn-fechar"
+                    class="btn-secondary"
+                >
+                    Cancelar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
